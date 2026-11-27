@@ -1,110 +1,76 @@
 <div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
 
-###
+# Mustafa Sonbol
 
-<div align="center">
+**Backend Software Engineer** · Java · Spring Boot · Microservices
 
-  <!-- LinkedIn badge -->
-  <a href="https://www.linkedin.com/in/mustafasonbol/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="linkedin logo" />
-  </a>
+Cairo, Egypt 🇪🇬
 
-  <br><br>
-
-  <!-- Contact Information -->
-  <p align="center" style="font-size:16px;">
-    <b>📫 Contact Me:</b><br>
-    <a href="mailto:msonbol37@gmail.com" style="text-decoration:none; color:#D14836;">
-      ✉️ msonbol37@gmail.com
-    </a>
-    <br>
-    📞 +201125894699
-  </p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mustafasonbol)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:msonbol37@gmail.com)
 
 </div>
 
+---
 
+## About
 
+Backend engineer with experience migrating legacy desktop and Java EE systems to Spring Boot web platforms, building REST APIs, and shipping GIS services. I care about clean architecture, SOLID principles, and well-tested code.
 
+- 💼 Software Engineer at **Wakeb Data** — GIS desktop apps with JavaFX and Spring Boot, integrated with a Python FastAPI geospatial layer
+- 🏭 Previously Full-Stack Developer at **Elsewedy Electric** — moved factory systems to Spring Boot, enabling real-time monitoring of 10+ production lines
+- 🎓 B.Sc. Computer Science, Ain Shams University
+- 📚 Currently deepening: Spring Boot, microservices, system design, performance, Docker & Kubernetes
 
+## Tech stack
 
-<h1 align="center">Hey there 👋</h1>
+**Languages**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-###
+**Backend**
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/JPA_/_Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Swagger](https://img.shields.io/badge/OpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
-<h3 align="left">👩‍💻  About Me</h3>
+**Data & DevOps**
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GeoServer](https://img.shields.io/badge/GeoServer-5CAE9E?style=flat-square)
 
-###
+**Frontend & Mobile**
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaFX](https://img.shields.io/badge/JavaFX-007396?style=flat-square&logo=openjdk&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
-<p align="left">I am Mustafa Sonbol from Cairo, Egypt<br><br>- 🔭 I am working as Full-Stack Java Developer<br>- 📚 I am currently learning advanced topics in Spring Boot, focusing on building scalable applications and mastering techniques to optimize code performance and database efficiency.currently learning ...<br>- ⚡ In my free time, I enjoy exploring new technologies, improving existing projects, and learning best practices for clean and efficient software design.</p>
+**Testing**
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
 
-###
+## Featured projects
 
-<h3 align="left">🛠 Language and tools</h3>
+| Project | Description | Stack |
+|---|---|---|
+| [**CV2Career**](https://github.com/MustafaSonbol/CV2Career) | Graduation project (Grade A). Parses CVs with deep-learning models and generates ATS-friendly resumes; job recommendation by skill match. | Flask, TensorFlow, Transformers, Flutter, Docker |
+| **E-Commerce Platform** | Full-stack store with JWT auth, role-based access, cart/checkout, payments and email notifications. | Spring Boot, Spring Security, JPA, React |
 
-###
+## Impact highlights
 
-<div align="left">
-  <!-- Programming Languages -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" height="40" alt="python logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" height="40" alt="java logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scala/scala-original-wordmark.svg" height="40" alt="scala logo" />
+- Cut incident response time by ~35% by migrating legacy desktop tools to real-time Spring Boot web apps
+- Reached ~80% test coverage on new modules with JUnit unit and integration tests
+- Reduced environment setup time by ~30% by containerizing GeoServer and backend services with Docker
+- Reduced reported defects by ~20% through refactoring and code reviews
 
-  <br><br>
+## Let's connect
 
-  <!-- Web & Frontend -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" height="40" alt="html5 logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" height="40" alt="css3 logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original-wordmark.svg" height="40" alt="bootstrap logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" height="40" alt="react logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original-wordmark.svg" height="40" alt="jquery logo" />
+I'm open to Java backend / software engineer opportunities (remote, hybrid or on-site).
 
-  <br><br>
-
-  <!-- Backend & Frameworks -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original-wordmark.svg" height="40" alt="spring boot logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-plain.svg" height="40" alt="java ee logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original-wordmark.svg" height="40" alt="swagger logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" height="40" alt="docker logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo" />
-
-  <br><br>
-
-  <!-- Databases -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" height="40" alt="mysql logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg" height="40" alt="postgresql logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" height="40" alt="mongodb logo" />
-
-  <br><br>
-
-  <!-- Tools & Testing -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original-wordmark.svg" height="40" alt="git logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" height="40" alt="github logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-plain-wordmark.svg" height="40" alt="junit logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original-wordmark.svg" height="40" alt="web services logo" />
-</div>
-
-###
+📫 [LinkedIn](https://linkedin.com/in/mustafasonbol) · ✉️ msonbol37@gmail.com
